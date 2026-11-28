@@ -1,11 +1,8 @@
 # Legends of Kingdom Rush — Android BYOG Launcher
 <img width="2266" height="978" alt="image" src="https://github.com/user-attachments/assets/09e8b43a-e6b9-41ed-9ec6-dd0e4859e2ab" />
 <img width="2264" height="973" alt="image" src="https://github.com/user-attachments/assets/8d67d35a-8c82-446f-8ad2-6fcdd127df75" />
-
-<img width="2400" height="1080" alt="screen_15_final" src="https://github.com/user-attachments/assets/95059fd8-3efd-476a-9b49-903bc173eb4b" />
-
 Play your legitimate Steam copy of **Legends of Kingdom Rush** (`PC / Windows`) natively on Android (`armeabi-v7a`, Mono, OpenGL ES 3 / Vulkan) using a pure **Bring-Your-Own-Game (BYOG) Android Launcher** — or optionally pre-build a standalone APK on Windows.
-
+<img width="2400" height="1080" alt="screen_15_final" src="https://github.com/user-attachments/assets/95059fd8-3efd-476a-9b49-903bc173eb4b" />
 > **Legal Notice (BYOG)**
 > This repository contains **zero** copyrighted game assets, DLLs, textures, audio, ripped shaders, or APKs. Both the Android Launcher APK (`build/LOK-BYOG-Launcher.apk`) and the source repository contain only open-source tooling, clean Unity `2020.3` runtime libraries, cleanly compiled Android shaders, and type schemas. You must own the game on Steam and supply your own local `Legends of Kingdom Rush` installation.
 
