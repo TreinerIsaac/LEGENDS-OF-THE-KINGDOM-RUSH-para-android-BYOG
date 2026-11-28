@@ -1,0 +1,54 @@
+# OS & IDEs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.user
+*.csproj
+*.sln
+.vs/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Unity generated caches, logs & build exports
+ShaderBuilder/Library/
+ShaderBuilder/Temp/
+ShaderBuilder/Obj/
+ShaderBuilder/Logs/
+ShaderBuilder/UserSettings/
+ShaderBuilder/MemoryCaptures/
+ShaderBuilder/Recordings/
+ShaderBuilder/ExportedGradle/
+ShaderBuilder/CompiledBundles/
+ShaderBuilder/Assets/GameShaders/
+ShaderBuilder/Assets/GameShaders.meta
+ShaderBuilder/Assets/Resources/
+ShaderBuilder/Assets/Resources.meta
+ShaderBuilder/Assets/Main.unity
+ShaderBuilder/Assets/Main.unity.meta
+
+# BYOG outputs, game files, dumps & test artifacts (copyrighted / generated)
+AndroidProject/
+LauncherProject/
+launcher_src/assets/
+build/
+ripped/
+assets_dump/
+*.apk
+*.aab
+*.obb
+*.o
+*.so
+*.log
+*.png
+*.jpg
+
+# Local research/inspection scripts used during initial porting
+tools/dump_*
+tools/extract_*
+tools/inspect_*
