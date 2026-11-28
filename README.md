@@ -1,4 +1,5 @@
 # Legends of Kingdom Rush — Android BYOG Launcher
+<img width="2400" height="1080" alt="screen_15_final" src="https://github.com/user-attachments/assets/95059fd8-3efd-476a-9b49-903bc173eb4b" />
 
 Play your legitimate Steam copy of **Legends of Kingdom Rush** (`PC / Windows`) natively on Android (`armeabi-v7a`, Mono, OpenGL ES 3 / Vulkan) using a pure **Bring-Your-Own-Game (BYOG) Android Launcher** — or optionally pre-build a standalone APK on Windows.
 
