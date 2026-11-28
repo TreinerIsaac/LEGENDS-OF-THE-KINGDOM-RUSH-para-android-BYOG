@@ -1,5 +1,6 @@
 # Legends of Kingdom Rush — Android BYOG Launcher
-<img width="1080" height="2400" alt="Screenshot_2026-11-28-01-05-02-321_com byog loklauncher 1" src="https://github.com/user-attachments/assets/2b6b43f8-e40e-4016-be36-21bed0a40d4b" />
+<img width="2266" height="978" alt="image" src="https://github.com/user-attachments/assets/09e8b43a-e6b9-41ed-9ec6-dd0e4859e2ab" />
+<img width="2264" height="973" alt="image" src="https://github.com/user-attachments/assets/8d67d35a-8c82-446f-8ad2-6fcdd127df75" />
 
 <img width="2400" height="1080" alt="screen_15_final" src="https://github.com/user-attachments/assets/95059fd8-3efd-476a-9b49-903bc173eb4b" />
 
